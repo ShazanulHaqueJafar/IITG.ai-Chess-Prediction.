@@ -1,7 +1,7 @@
 # IITG.ai Square One — Chess Elo Prediction
 
-**Participant:** [Your full name]  
-**IITG roll number:** [Add your roll number]
+**Participant:**SHAZANUL HAQUE JAFAR  
+**IITG roll number:** 260122051
 
 ## Approach
 Task 1 predicts the White and Black player Elo ratings from supplied chess game logs. The notebook audits the raw data, cleans target ratings and categorical fields, extracts move-sequence features from UCI and SAN notation, validates with a group-based split by `game_id`, and trains separate CatBoost regressors for the two targets.
